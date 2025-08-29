@@ -17,7 +17,6 @@ class Recipes implements FromCollection
         'name',
         'description',
         'categories',
-        'price',
         'unit_measurement'
         ])->get();
     }
@@ -27,7 +26,6 @@ class Recipes implements FromCollection
             'Nombre',
             'Descripción',
             'Categorías',
-            'Precio',
             'Unidad de Medida'
         ];
     }

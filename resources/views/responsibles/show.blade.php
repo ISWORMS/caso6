@@ -65,6 +65,17 @@
                         </div>
                     </div>
 
+                 <div class="row">
+                        <div class="col-lg-12">
+                            <div class="form-group">
+                                <label for="gender" class="form-control-label">
+                                    <i class="fas fa-user">Genero</i>
+                                </label>
+                                <p>{{ $responsibles->gender }}</p>
+                            </div>
+                        </div>
+                    </div>
+
                      <div class="row">
                         <div class="col-lg-12">
                             <div class="form-group">

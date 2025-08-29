@@ -25,8 +25,9 @@
                         <th scope="col">cedula</th>
                         <th scope="col">telefono</th>
                         <th scope="col">fecha de nacimiento</th>
+                        <th scope="col">genero</th>
                         <th scope="col">edad</th>
-                        <th scope="col">email</th>
+                        <th scope="col">correo electronico</th>
                         <th scope="col">estado civil</th>
                         <th scope="col">direccion</th>
                         <th scope="col">Acciones</th>
@@ -39,6 +40,7 @@
                                     <td>{{ $supplier->identification_card }}</td>
                                     <td>{{ $supplier->telephone }}</td>
                                     <td>{{ $supplier->date_birth }}</td>
+                                    <td>{{ $supplier->gender }}</td>
                                     <td>{{ $supplier->age }}</td>
                                     <td>{{ $supplier->email }}</td>
                                     <td>{{ $supplier->marital_status }}</td>

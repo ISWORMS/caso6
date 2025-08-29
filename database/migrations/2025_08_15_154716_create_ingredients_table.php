@@ -19,7 +19,7 @@ return new class extends Migration
             $table->string('unit_measurement');
             $table->integer('amount');
 
-             $table->integer('raw_material_id')->unsigned();
+            $table->integer('raw_material_id')->unsigned();
             $table->foreign('raw_material_id')
                   ->references('id')
                   ->on('raw_materials')

@@ -13,14 +13,15 @@ return new class extends Migration
     {
         Schema::create('responsibles', function (Blueprint $table) {
             $table->increments('id');
-              $table->string('name');
-              $table->string('identification_card')->unique();
-              $table->string('telephone');
-              $table->date('date_birth');
-              $table->string('age',3);
-              $table->string('email')->unique();
-              $table->string('marital_status');
-              $table->text('address');
+            $table->string('name');
+            $table->string('identification_card')->unique();
+            $table->string('telephone');
+            $table->date('date_birth');
+            $table->string('gender');
+            $table->string('age',3);
+            $table->string('email')->unique();
+            $table->string('marital_status');
+            $table->text('address');
 
             $table->timestamps();
         });

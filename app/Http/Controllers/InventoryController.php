@@ -9,7 +9,7 @@ use App\Models\Product;
 use App\Models\Supplier;
 use App\Models\Responsible;
 use App\Http\Requests\InventoryRequest;
-use App\Exports\InventoriesExport;
+use App\Exports\Inventories;
 use Maatwebsite\Excel\Facades\Excel;
 class InventoryController extends Controller
 {
@@ -91,7 +91,7 @@ class InventoryController extends Controller
     }
     public function export()
     {
-        return Excel::download(new InventoriesExport, 'inventories.xlsx');
+        return Excel::download(new Inventories, 'inventories.xlsx');
     }   
     
 }

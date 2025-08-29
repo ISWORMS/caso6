@@ -2,18 +2,18 @@
 
 namespace App\Exports;
 
-use App\Models\Inventary;
+use App\Models\Inventory;
 use Maatwebsite\Excel\Concerns\FromCollection;
 use Maatwebsite\Excel\Concerns\WithHeadings;
 
-class Inventaries implements FromCollection
+class Inventories implements FromCollection
 {
     /**
     * @return \Illuminate\Support\Collection
     */
     public function collection()
     {
-        return Inventary::select([
+        return Inventory::select([
         'name',
         'description',
         'purchase_date',

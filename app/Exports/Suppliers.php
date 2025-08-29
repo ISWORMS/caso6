@@ -17,8 +17,9 @@ class Suppliers implements FromCollection
             'name',
             'identification_card',
             'telephone',
-            'age',
             'date_birth',
+            'gender',
+            'age',
             'email',
             'marital_status',
             'address'
@@ -32,8 +33,9 @@ class Suppliers implements FromCollection
             'Nombre',
             'Cedula',
             'Teléfono',
-            'Edad',
             'Fecha de Nacimiento',
+            'Genero',
+            'Edad',
             'Correo Electrónico',
             'Estado Civil',
             'Dirección'

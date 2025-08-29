@@ -22,11 +22,13 @@
                         <thead class="thead-light">
                             <tr>
                                 <th scope="col">Nombre</th>
+                                <th scope="col">Descripcion</th>
                                 <th scope="col">unidad de medida</th>
                                 <th scope="col">fecha de aquisicion</th>
                                 <th scope="col">cantidad</th>
                                 <th scope="col">proveedor</th>
                                 <th scope="col">responsable</th>
+                                <th scope="col">fecha de registro</th>
                                 <th scope="col">Acciones</th>
 
                             </tr>
@@ -35,6 +37,7 @@
                             @foreach ($raw_materials as $raw_material)
                                 <tr>
                                     <td>{{ $raw_material->name }}</td>
+                                    <td>{{ $raw_material->description }}</td>
                                     <td>{{ $raw_material->unit_measurement }}</td>
                                     <td>{{ $raw_material->date_adquisition }}</td>
                                     <td>{{ $raw_material->amount }}</td>

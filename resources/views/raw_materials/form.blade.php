@@ -12,6 +12,18 @@
         </div>
     </div>
 
+    <div class="row">
+        <div class="col-lg-6">
+            <div class="form-group">
+                <label class="form-control-label" for="descripcion">Descripcion</label>
+                <input type="text" id="description" name="description" class="form-control form-control-alternative"
+                placeholder="description"
+                value="{{ old('description', $raw_materials->description)}}">
+            </select>
+            </div>
+        </div>
+    </div>
+
 
     <div class="row">
         <div class="col-lg-6">

@@ -19,8 +19,7 @@ class ProductRequest extends FormRequest
             'description'     => 'required|string|max:255|min:10',
             'type'            => 'required|string|max:255|min:3',
             'portions'        => 'required|string|max:255|min:1',
-            'creation_date'   => 'required|date',
-            'expiration_date' => 'required|date',
+            'sales_price'    => 'required|numeric|min:0',
             'recipe_id'       => 'required'
         ];
     }
@@ -44,10 +43,9 @@ class ProductRequest extends FormRequest
             'portions.string'           => 'Las porciones deben ser una cadena de texto.',
             'portions.max'              => 'Las porciones no deben exceder 255 caracteres.',
             'portions.min'              => 'Las porciones deben tener al menos 1 carácter.',
-            'creation_date.required'    => 'La fecha de creación es obligatoria.',
-            'creation_date.date'        => 'La fecha de creación debe ser una fecha válida.',
-            'expiration_date.required'  => 'La fecha de expiración es obligatoria.',
-            'expiration_date.date'      => 'La fecha de expiración debe ser una fecha válida.',
+            'sales_price.required'      => 'El precio de venta es obligatorio.',
+            'sales_price.numeric'       => 'El precio de venta debe ser un número.',
+            'sales_price.min'           => 'El precio de venta no puede ser negativo.',
             'recipe_id.required'        => 'La receta es obligatoria.'
         ];
     }

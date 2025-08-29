@@ -7,7 +7,7 @@ use App\Models\Production;
 use App\Http\Requests\ProductionRequest;
 use App\Models\Responsible;
 use App\Models\Product;
-use App\Exports\ProductionsExport;
+use App\Exports\Productions;
 use Maatwebsite\Excel\Facades\Excel;
 class ProductionController extends Controller
 {
@@ -83,6 +83,6 @@ class ProductionController extends Controller
     }
     public function export()
     {
-        return Excel::download(new ProductionsExport, 'productions.xlsx');
+        return Excel::download(new Productions, 'productions.xlsx');
     }
 }

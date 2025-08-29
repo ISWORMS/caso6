@@ -20,7 +20,6 @@ class RecipeRequest extends FormRequest
             'name' => 'required|string|max:255',
             'description' => 'required|string|max:255|min:10',
             'categories' => 'required|string|max:255|min:3',
-            'price' => 'required|numeric|between:0,999999.99',
             'unit_measurement' => 'required|string|max:255|min:1'
         ];
     }
@@ -40,9 +39,6 @@ class RecipeRequest extends FormRequest
             'categories.string' => 'Las categorías deben ser una cadena de texto.',
             'categories.max' => 'Las categorías no deben exceder 255 caracteres.',
             'categories.min' => 'Las categorías deben tener al menos 3 caracteres.',
-            'price.required' => 'El precio es obligatorio.',
-            'price.numeric' => 'El precio debe ser un número.',
-            'price.between' => 'El precio debe estar entre 0 y 999999.99.',
             'unit_measurement.required' => 'La unidad de medida es obligatoria.',
             'unit_measurement.string' => 'La unidad de medida debe ser una cadena de texto.',
             'unit_measurement.max' => 'La unidad de medida no debe exceder 255 caracteres.',

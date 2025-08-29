@@ -2,7 +2,7 @@
 
 namespace App\Exports;
 
-use App\Models\Poduction;
+use App\Models\Production;
 use Maatwebsite\Excel\Concerns\FromCollection;
 use Maatwebsite\Excel\Concerns\WithHeadings;
 
@@ -13,28 +13,22 @@ class Productions implements FromCollection
     */
     public function collection()
     {
-        return Poduction::select([
-            'name',
-            'description',
-            'categories',
-            'price',
-            'unit_measurement',
-            'creation_date',
-            'expiration_date',
-            'Recipe_id'
+        return Production::select([
+        'name',
+        'quanty_produced',
+        'datetime',
+        'responsible_id',
+        'product_id'
         ])->get();
     }
     public function headings(): array
     {
         return [
             'Nombre',
-            'Descripción',
-            'Categorías',
-            'Precio',
-            'Unidad de Medida',
-            'Fecha de Creación',
-            'Fecha de Expiración',
-            'Receta'
+            'Cantidad Producida',
+            'Fecha y Hora',
+            'Responsable',
+            'Producto'
         ];
     }
 }

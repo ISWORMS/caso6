@@ -14,6 +14,7 @@ return new class extends Migration
         Schema::create('raw_materials', function (Blueprint $table) {
             $table->increments('id');
             $table->string('name');
+            $table->string('description');
             $table->string('unit_measurement');
             $table->date('date_adquisition');
             $table->integer('amount');

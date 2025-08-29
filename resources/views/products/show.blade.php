@@ -34,6 +34,17 @@
                         </div>
                     </div>
 
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="form-group">
+                                <label for="sales_price" class="form-control-label">
+                                    <i class="fas fa-user">precio de venta</i>
+                                </label>
+                                <p>{{ $products->sales_price }}</p>
+                            </div>
+                        </div>
+                    </div>
+
                        <div class="row">
                         <div class="col-lg-12">
                             <div class="form-group">
@@ -70,7 +81,7 @@
                     </div>
 
 
-                                       <div class="row">
+                    <div class="row">
                         <div class="col-lg-12">
                             <div class="form-group">
                                 <label for="expiration_date" class="form-control-label">

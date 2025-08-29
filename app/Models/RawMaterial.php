@@ -13,6 +13,7 @@ class RawMaterial extends Model
 
     protected $fillable = [
         'name',
+        'description',
         'unit_measurement',
         'date_adquisition',
         'amount',

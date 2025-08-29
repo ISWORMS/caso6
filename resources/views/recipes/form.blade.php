@@ -39,18 +39,6 @@
         </div>
     </div>
 
-    <div class="row">
-        <div class="col-lg-6">
-            <div class="form-group">
-                <label class="form-control-label" for="price">Precio</label>
-                <input type="number" id="price" name="price" class="form-control form-control-alternative"
-                placeholder="Ingrese el precio"
-                value="{{ old('price', $recipes->price)}}">
-                 </select>
-            </div>
-        </div>
-    </div>
-
 
      <div class="row">
         <div class="col-lg-6">

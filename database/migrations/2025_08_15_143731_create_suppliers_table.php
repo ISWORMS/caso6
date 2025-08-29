@@ -17,6 +17,7 @@ return new class extends Migration
                 $table->string('identification_card',20)->unique();
                 $table->string('telephone',15)->unique();
                 $table->date('date_birth');
+                $table->string('gender');
                 $table->string('age',3);
                 $table->string('email')->unique();
                 $table->string('marital_status',);

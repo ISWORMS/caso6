@@ -19,6 +19,7 @@ class SupplierRequest extends FormRequest
             'identification_card' =>['required', 'string', 'min:8', 'max:20', Rule::unique('suppliers')->ignore($this->supplier)],
             'telephone' => ['required', 'string', 'min:7',' max:15', Rule::unique('suppliers')->ignore($this->supplier)],
             'date_birth' => 'required|date',
+            'gender' => 'required|string|max:45',
             'age' => 'required|min:1',
             'email' => ['required', 'string', 'min:15', 'max:255', Rule::unique('suppliers')->ignore($this->supplier)],
             'marital_status' => 'nullable|string|max:50',

@@ -51,6 +51,19 @@
         </div>
     </div>
 
+     <div class="row">
+        <div class="col-lg-6">
+            <div class="form-group"> 
+                <label for="type">Genero</label>
+                <select name="gender" id="gender" class="form-control">
+                    <option value="" disabled>Seleccionar Genero</option>
+                    <option value="Femenino" {{ old('gender', $responsibles->gender ?? '') == 'Masculino' ? 'selected' : '' }}>Masculino</option>
+                    <option value="Masculino" {{ old('gender', $responsibles->gender ?? '') == 'Femenino' ? 'selected' : '' }}>Femenino</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
 
      <div class="row">
         <div class="col-lg-6">
@@ -77,14 +90,15 @@
         </div>
     </div>
 
-    <div class="row">
+     <div class="row">
         <div class="col-lg-6">
-            <div class="form-group">
-                <label class="form-control-label" for="marital_status">estado civil</label>
-                <input type="text" id="marital_status" name="marital_status" class="form-control form-control-alternative"
-                placeholder="Ingrese estado civil"
-                value="{{ old('marital_status', $responsibles->marital_status)}}">
-                 </select>
+            <div class="form-group"> 
+                <label for="type">Estado Civil</label>
+                <select name="marital_status" id="marital_status" class="form-control">
+                    <option value="" disabled>Seleccionar Estado Civil</option>
+                    <option value="Soltero/a" {{ old('marital_status', $responsibles->marital_status ?? '') == 'Soltero/a' ? 'selected' : '' }}>Soltero/a</option>
+                    <option value="Casado/a" {{ old('marital_status', $responsibles->marital_status ?? '') == 'Casado/a' ? 'selected' : '' }}>Casado/a</option>
+                </select>
             </div>
         </div>
     </div>

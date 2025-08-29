@@ -22,11 +22,11 @@
                         <thead class="thead-light">
                             <tr>
                                 <th scope="col">Nombre</th>
-                                <th scope="col">tipo</th>
-                                <th scope="col">porciones</th>
-                                <th scope="col">fecha de creacion</th>
-                                <th scope="col">fecha de expiracion</th>
-                                <th scope="col">receta</th>
+                                <th scope="col">Descripcion</th>
+                                <th scope="col">Type</th>
+                                <th scope="col">Porciones</th>
+                                <th scope="col">Precio de venta</th>
+                                <th scope="col">Receta</th>
                                 <th scope="col">Acciones</th>
 
                             </tr>
@@ -35,10 +35,10 @@
                             @foreach ($products as $product)
                                 <tr>
                                     <td>{{ $product->name }}</td>
+                                    <td>{{ $product->description }}</td>
                                     <td>{{ $product->type }}</td>
                                     <td>{{ $product->portions }}</td>
-                                    <td>{{ $product->creation_date }}</td>
-                                    <td>{{ $product->expiration_date }}</td>
+                                    <td>{{ $product->sales_price }}</td>
                                     <span class= "badge badge-pill badge-primary">{{$product->id}}</span>
                                     <td>
                                     {{$product->recipe->name}}
@@ -51,9 +51,6 @@
                                         <a href="{{ route('products.edit', $product->id) }}" class="btn btn-info btn-sm"
                                             style="margin-right: 5px">
                                             <i class="fas fa-edit">Editar</i>
-                                        </a>
-                                        <a href="{{ route('products.export') }}" class="btn btn-success me-2">
-                                            <i class="fas fa-file-excel me-1"></i>exportar Excel
                                         </a>
                                         <form action="{{ route('products.destroy', $product->id) }}" method="POST"
                                             style="display: inline-block; margin: 0; display: flex; align-items: center;"

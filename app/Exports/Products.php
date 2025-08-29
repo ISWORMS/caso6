@@ -18,8 +18,7 @@ class Products implements FromCollection
         'description',
         'type',
         'portions',
-        'creation_date',
-        'expiration_date',
+        'sales_price',
         'Recipe_id'
         ]);
     }
@@ -30,8 +29,7 @@ class Products implements FromCollection
             'Descripción',
             'Tipo',
             'Porciones',
-            'Fecha de Creación',
-            'Fecha de Expiración',
+            'Precio de Venta',
             'Receta'
         ];
     }

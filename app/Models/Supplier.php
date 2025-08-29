@@ -15,8 +15,9 @@ class Supplier extends Model
         'name',
         'identification_card',
         'telephone',
-        'age',
         'date_birth',
+        'gender',
+        'age',
         'email',
         'marital_status',
         'address'

@@ -34,6 +34,17 @@
                         </div>
                     </div>
 
+                     <div class="row">
+                        <div class="col-lg-12">
+                            <div class="form-group">
+                                <label for="description" class="form-control-label">
+                                    <i class="fas fa-user">Descripcion</i>
+                                </label>
+                                <p>{{ $raw_materials->description }}</p>
+                            </div>
+                        </div>
+                    </div>
+
                        <div class="row">
                         <div class="col-lg-12">
                             <div class="form-group">

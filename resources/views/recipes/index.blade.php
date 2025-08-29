@@ -24,7 +24,6 @@
                         <th scope="col">Nombre</th>
                         <th scope="col">Descripcion</th>
                         <th scope="col">Categorias</th>
-                        <th scope="col">precio</th> 
                         <th scope="col">unidad de medida</th>
                         <th scope="col">Acciones</th>
                     </tr>
@@ -35,7 +34,6 @@
                                     <td>{{ $recipe->name }}</td>
                                     <td>{{ $recipe->description }}</td>
                                     <td>{{ $recipe->categories }}</td>
-                                    <td>{{ $recipe->price }}</td>
                                     <td>{{ $recipe->unit_measurement }}</td>
 
                                     <td style="white-space: nowrap; display: flex; align-items: center;">

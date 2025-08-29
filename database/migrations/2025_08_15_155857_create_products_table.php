@@ -17,9 +17,8 @@ return new class extends Migration
             $table->string('description');
             $table->string('type',45);
             $table->string('portions',100);
-            $table->date('creation_date');
-            $table->date('expiration_date');
-
+            $table->decimal('sales_price',10,2);
+            
             $table->integer('recipe_id')->unsigned();
             $table->foreign('recipe_id')
                   ->references('id')

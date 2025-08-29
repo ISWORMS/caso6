@@ -17,8 +17,7 @@ class Product extends Model
         'categories',
         'type',
         'portions',
-        'creation_date',
-        'expiration_date',
+        'sales_price',
         'recipe_id'
     ];
 

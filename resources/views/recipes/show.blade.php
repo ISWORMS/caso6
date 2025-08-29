@@ -53,17 +53,6 @@
                         </div>
                     </div>
 
-                     <div class="row">
-                        <div class="col-lg-12">
-                            <div class="form-group">
-                                <label for="price" class="form-control-label">
-                                    <i class="fas fa-user">Precio</i>
-                                </label>
-                                <p>{{ $recipes->price }}</p>
-                            </div>
-                        </div>
-                    </div>
-
 
                      <div class="row">
                         <div class="col-lg-12">

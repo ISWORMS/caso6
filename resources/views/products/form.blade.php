@@ -56,29 +56,16 @@
     <div class="row">
         <div class="col-lg-6">
             <div class="form-group">
-                <label class="form-control-label" for="creation_date">fecha de creacion</label>
-                <input type="date" id="creation_date" name="creation_date" class="form-control form-control-alternative"
-                placeholder="fecha de creacion"
-                value="{{ old('creation_date', $products->creation_date)}}">
-                 </select>
-            </div>
-        </div>
-    </div>
-
-      <div class="row">
-        <div class="col-lg-6">
-            <div class="form-group">
-                <label class="form-control-label" for="expiration_date">fecha de expiracion</label>
-                <input type="date" id="expiration_date" name="expiration_date" class="form-control form-control-alternative"
-                placeholder="Fecha de expiracion"
-                value="{{ old('creation_expiration_date', $products->expiration_date)}}">
+                <label class="form-control-label" for="sales_price">precio de venta</label>
+                <input type="number" id="sales_price" name="sales_price" class="form-control form-control-alternative"
+                placeholder="Precio de venta"
+                value="{{ old('sales_price', $products->sales_price)}}">
                  </select>
             </div>
         </div>
     </div>
 
 
-    
     <div class= "col-lg-6">
         <div class="form-group">
             <label class= "form-control-label" for=subject_id>

@@ -15,6 +15,7 @@ class RawMaterials implements FromCollection
     {
         return RawMaterial::select([
             'Name',
+            'description',
             'unit_measurement',
             'Date_adquisition',
             'amount',
@@ -26,6 +27,7 @@ class RawMaterials implements FromCollection
     {
         return [
             'Nombre',
+            'Descripción',
             'Unidad de Medida',
             'Fecha de Adquisición',
             'Cantidad',
